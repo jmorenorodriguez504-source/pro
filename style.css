@@ -1,0 +1,45 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+main{
+    height: 700px;
+    width: 100%;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ca{
+    height: 400px;
+    width: 400px;
+    background-color: aqua;
+    border-radius: 70px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.os{
+    height: 125px;
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.o{
+    height: 125px;
+    width: 125px;
+    background-color: white;
+    border-radius: 100px;
+}
+
+.bo{
+    height: 60px;
+    width: 350px;
+    background-color: white;
+    border-radius: 30px;
+}
